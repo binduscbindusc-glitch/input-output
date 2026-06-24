@@ -1,2 +1,2 @@
 # input-output
-input() function used to take the  input from the user and  print() function used to display output on the screen."
+Input() function used to take the  input frlom the user and  print() function used to display output on the screen."
